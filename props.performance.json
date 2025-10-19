@@ -1,0 +1,24 @@
+{
+  "PDP_dataCSV": {
+    "source": "s3",
+    "value": "s3://loadranger-ngc/mwap/pdp.csv",
+    "randomizeLines": true
+  },
+
+  "GetReviews_dataCSV": {
+    "source": "s3",
+    "value": "s3://loadranger-ngc/mwap/getReviews.csv",
+    "randomizeLines": true
+  },
+
+  "Inventory_dataCSV": {
+    "source": "s3",
+    "value": "s3://loadranger-ngc/mwap/inventory.csv",
+    "randomizeLines": true
+  },
+
+  "hostPerformOrigin": "kiwi-cne-perform.kiwi-cne-npd.lllapi.vision",
+  "hostPerformAkamai": "perform.lululemon.com",
+  "pathAkamai": "/cne/graphql",
+  "path": "/graphql"
+}

@@ -1,0 +1,29 @@
+{
+  "productName": "MWAP",
+  "environment": "performance",
+  "pathData": {
+    "source": "relativePath",
+    "value": "/mwap"
+  },
+  "pathRoot": {
+    "source": "relativePath",
+    "value": ""
+  },
+  "pathCommon": {
+    "source": "relativePath",
+    "value": "../common"
+  },
+  "pathCommonScripts": {
+    "source": "relativePath",
+    "value": "../common/groovy"
+  },
+  "pathModules": {
+    "source": "relativePath",
+    "value": "/modules"
+  },
+  "ptFlag": "true",
+  "threads": "300",
+  "timeRampUp": "60",
+  "loops": "1",
+  "duration": "60"
+}
